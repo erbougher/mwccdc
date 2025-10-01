@@ -1,0 +1,62 @@
+<html layout:decorate="~{/layout/bootstrap}">
+
+<head>
+<title>Bootstrap Features</title>
+<style>
+    .header-box {
+        background-color: #fff3e0;
+        padding: 30px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+    
+    .orange-text {
+        color: #ff6f00;
+    }
+    
+    .purple-text {
+        color: #7b1fa2;
+    }
+</style>
+</head>
+
+<div layout:fragment="content">
+    
+    <!-- Header -->
+    <div class="header-box text-center">
+        <h1 class="orange-text">Features Page</h1>
+        <p>Here are some Bootstrap components</p>
+    </div>
+
+    <!-- Buttons -->
+    <div class="mb-4">
+        <h3 class="purple-text">Different Button Styles:</h3>
+        <button class="btn btn-primary">Primary Button</button>
+        <button class="btn btn-success">Success Button</button>
+        <button class="btn btn-warning">Warning Button</button>
+        <button class="btn btn-info">Info Button</button>
+    </div>
+
+    <!-- List Group -->
+    <div class="mb-4">
+        <h3 class="orange-text">My Favorite Things:</h3>
+        <ul class="list-group">
+            <li class="list-group-item">Spring Boot - Easy to use!</li>
+            <li class="list-group-item">Thymeleaf - Makes web pages dynamic</li>
+            <li class="list-group-item">Bootstrap - Looks nice without much work</li>
+            <li class="list-group-item">Java - My programming language</li>
+        </ul>
+    </div>
+
+    <!-- Badge Examples -->
+    <div class="mb-4">
+        <h3 class="purple-text">Tags with Badges:</h3>
+        <span class="badge bg-primary">New</span>
+        <span class="badge bg-success">Active</span>
+        <span class="badge bg-danger">Important</span>
+        <span class="badge bg-warning text-dark">Popular</span>
+    </div>
+
+</div>
+
+</html>

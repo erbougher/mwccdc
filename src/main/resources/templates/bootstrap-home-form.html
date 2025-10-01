@@ -1,0 +1,43 @@
+<html layout:decorate="~{/layout/bootstrap}">
+
+<head>
+<title>Bootstrap Home</title>
+<style>
+    .welcome-box {
+        background-color: #e3f2fd;
+        padding: 30px;
+        border-radius: 10px;
+        margin: 20px 0;
+    }
+    
+    .blue-text {
+        color: #1976d2;
+    }
+</style>
+</head>
+
+<div layout:fragment="content">
+    
+    <!-- Welcome Section -->
+    <div class="welcome-box text-center">
+        <h1 class="blue-text">Welcome to My Website!</h1>
+        <p>This is my Spring Boot project with Bootstrap</p>
+    </div>
+
+    <!-- Alert -->
+    <div class="alert alert-info" role="alert">
+        This is an alert component - it shows important messages!
+    </div>
+
+    <!-- Card -->
+    <div class="card mt-4">
+        <div class="card-body">
+            <h5 class="card-title blue-text">About This Project</h5>
+            <p class="card-text">I built this website using Spring Boot, Thymeleaf, and Bootstrap. It has a nice layout and colorful components!</p>
+            <button class="btn btn-primary">Learn More</button>
+        </div>
+    </div>
+
+</div>
+
+</html>
